@@ -52,7 +52,7 @@ Frappe support realtime events over websockets via Socket.io . Frappe React SDK 
 ### FAQs
 
 1. How to use the SWR configuration?
-2. How to use caching in SWR?
+2. How to use caching in SWR (keys in SWR)?
 3. How do I only make a fetch/GET request conditionally instead of on mount?
 4. How do I stop unnecessary re-requests on focus/error?
 
