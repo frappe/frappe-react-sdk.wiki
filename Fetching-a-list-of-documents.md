@@ -1,4 +1,4 @@
-# useFrappeGetDocList
+## useFrappeGetDocList
 
 To fetch a list of documents of a certain `DocType`, use the `useFrappeGetDocList` hook.
 
