@@ -1,3 +1,5 @@
+# useFrappeGetDocList
+
 To fetch a list of documents of a certain `DocType`, use the `useFrappeGetDocList` hook.
 
 This hook makes a GET API request to the [/api/resource/:doctype](https://frappeframework.com/docs/user/en/api/rest#listing-documents) endpoint.
