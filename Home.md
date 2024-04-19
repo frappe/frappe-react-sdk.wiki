@@ -14,7 +14,7 @@ Welcome to the frappe-react-sdk documentation!
 
 Database hooks use the standard REST APIs that are available in Frappe framework for fetching and updating documents.
 
-* Fetching a list of documents (`useFrappeGetDocList`)
+* [Fetching a list of documents - useFrappeGetDocList ](https://github.com/The-Commit-Company/frappe-react-sdk/wiki/Fetching-a-list-of-documents)
 * Fetching a document (`useFrappeGetDoc`)
 * Creating a document (`useFrappeCreateDoc`)
 * Updating a document (`useFrappeUpdateDoc`)
